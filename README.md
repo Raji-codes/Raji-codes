@@ -43,4 +43,4 @@ I've taken part in hackathons and buildathons (Techkora'26, Forgex'2026, Stella 
 ## Let's connect
 
 📫 rajeswaric225@gmail.com
-💼 [LinkedIn](your-linkedin-url)
+💼 [LinkedIn]((https://www.linkedin.com/in/rajeswari-c-22399924a/))
