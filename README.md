@@ -38,7 +38,7 @@ Turns raw data into insights through a multi-stage workflow, and lets you dig de
 
 ## Beyond code
 
-I've taken part in hackathons and buildathons (Techkora'26, Forgex'2026, Stella Maris College), and I led three Rotaract projects. That's where most of my teamwork and leadership skills came from.
+I've taken part in hackathons and buildathons, and I led few Rotaract projects. That's where most of my teamwork and leadership skills came from.
 
 ## Let's connect
 
