@@ -1,14 +1,14 @@
 # Hi, I'm Rajeswari ✨
 
-I'm an MCA student in Chennai, working toward a career in cloud engineering.
+I'm currently pursuing a Master's degree in Computer Applications in Chennai and am working toward a career in cloud engineering, with a focus on cloud technologies, software development, and infrastructure automation.
 
 I started out building full-stack and AI-powered apps. Somewhere along the way I got more curious about what happens after the code is written: how it gets built, shipped, and kept running. These days I spend most of my time with AWS, Docker, Terraform, and CI/CD pipelines.
 
 ## What I'm up to
 
-- 🔭 **Building:** event-driven systems on AWS
-- 🌱 **Learning:** deeper cloud infrastructure (EC2, VPC, CloudWatch) and DevOps practices
-- 🤝 **Open to:** internships, cloud/DevOps opportunities, and collaboration
+-  **Building:** event-driven systems on AWS
+-  **Learning:** deeper cloud infrastructure (EC2, VPC, CloudWatch) and DevOps practices
+-  **Open to:** internships, cloud/DevOps opportunities, and collaboration
 
 ## Things I've built
 
